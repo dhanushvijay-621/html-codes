@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>my calculator</title>
+</head>
+<body>
+    <h2>javascript calculator</h2></center>
+    <p>enter value 1 :<input type="text" id="number1"></p>
+    <p>enter value 2 :<input type="text" id="number2"></p>
+    <button type="button" onclick="calculateSum()">calculate sum</button>
+    <p>Sum is :<span id="sum"></span></p>
+    <script>
+        function calculateSum() {
+            var x = document.getElementById("number1").value;
+            var y = document.getElementById("number2").value;
+            var sum = Number(x) + Number(y);
+            document.getElementById("sum").textContent = sum;
+        }
+    </script>
+</body>
+</html>       
+           
+    
+     
